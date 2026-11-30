@@ -47,7 +47,7 @@
 
           nativeBuildInputs = [ pkgs.nodejs_24 ];
 
-          vendorHash = "sha256-5jrxI+zSKbopGs5GmGVyqQcMHNZJbCsiFEH/LPXWxpk=";
+          vendorHash = "sha256-CTJXgzZOAJkD8zuEsatNTqwKoj3RFRh2LN2/Y+8juBQ=";
 
           env = {
             CGO_ENABLED = 1;
