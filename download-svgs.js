@@ -2,9 +2,13 @@ import { spawnSync } from "node:child_process";
 import { join } from "path";
 import { mkdirSync, readFileSync, rmdirSync, writeFileSync } from "fs";
 import { locate } from "@iconify/json";
-import { IconSet } from "@iconify/tools";
-import { cleanupSVG } from "@iconify/tools/lib/svg/cleanup";
-import { runSVGO } from "@iconify/tools/lib/optimise/svgo";
+import { createRequire } from "node:module";
+
+// Iconify Tools 3's ESM build expects a default export removed in Cheerio 1.
+const require = createRequire(import.meta.url);
+const { IconSet } = require("@iconify/tools");
+const { cleanupSVG } = require("@iconify/tools/lib/svg/cleanup");
+const { runSVGO } = require("@iconify/tools/lib/optimise/svgo");
 
 const outputDir = "svg";
 
