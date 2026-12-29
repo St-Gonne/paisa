@@ -57,7 +57,8 @@ function makeRow(cells: TextItemWithPosition[]): string[] {
  * @param data
  */
 export async function pdf2array(data: ArrayBuffer): Promise<string[][]> {
-  const loader = pdfjs.getDocument(data);
+  // Disable runtime code generation while using PDF.js 3 (GHSA-wgrm-67xf-hhpq).
+  const loader = pdfjs.getDocument({ data, isEvalSupported: false });
   loader.onPassword = (cb: any) => {
     const password = prompt(
       "Please enter the password to open this PDF file. Press cancel to exit."
