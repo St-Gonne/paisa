@@ -21,7 +21,7 @@
           src = ./.;
 
           nativeBuildInputs = [ pkgs.nodejs_24 ];
-          npmDepsHash = "sha256-6/VVmAhuCJLlhnVK8vgq6ZAGLSUYKB8iJ88AnXxoUsk=";
+          npmDepsHash = "sha256-2emij/IlnN14/POSRKN0Xgm5lhhhEuY57G2/2mhBYq8=";
           npmBuildScript = "build";
           npmInstallFlags = [ "--ignore-scripts" ];
           npmRebuildFlags = [ "--ignore-scripts" ];
@@ -47,7 +47,7 @@
 
           nativeBuildInputs = [ pkgs.nodejs_24 ];
 
-          vendorHash = "sha256-CTJXgzZOAJkD8zuEsatNTqwKoj3RFRh2LN2/Y+8juBQ=";
+          vendorHash = "sha256-B11DSvCIe5jNx5cY1G8Uq88ue4Q5ZNCLqoWm7VkxbG4=";
 
           env = {
             CGO_ENABLED = 1;

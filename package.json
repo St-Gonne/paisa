@@ -5,7 +5,7 @@
   "scripts": {
     "parser-build": "lezer-generator src/lib/sheet/language.grammar -o src/lib/sheet/parser && lezer-generator src/lib/search/parser/query.grammar -o src/lib/search/parser/parser",
     "parser-build-debug": "lezer-generator src/lib/sheet/language.grammar --names -o src/lib/sheet/parser && lezer-generator src/lib/search/parser/query.grammar --names -o src/lib/search/parser/parser",
-    "dev": "vite dev --host 0.0.0.0",
+    "dev": "vite dev",
     "build": "vite build",
     "build:watch": "vite build --watch",
     "preview": "vite preview",
@@ -51,7 +51,7 @@
     "sprintf-js": "^1.1.2",
     "stemmer": "^2.0.1",
     "svelte-carousel": "^1.0.25",
-    "svelte-file-dropzone": "^2.0.1",
+    "svelte-file-dropzone": "2.0.2",
     "svelte-language-server": "^0.15.0",
     "svelte-local-storage-store": "^0.6.0",
     "svelte-select": "^5.8.0",
@@ -59,7 +59,7 @@
     "tabulator-tables": "^6.3.1",
     "textures": "^1.2.3",
     "tippy.js": "^6.3.7",
-    "xlsx": "https://cdn.sheetjs.com/xlsx-0.19.3/xlsx-0.19.3.tgz",
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz",
     "xlsx-populate": "^1.21.0"
   },
   "devDependencies": {
@@ -112,7 +112,8 @@
     "wait-port": "^1.1.0"
   },
   "overrides": {
-    "canvas": "3.2.0"
+    "canvas": "3.2.0",
+    "tar@6": "8.2.3"
   },
   "type": "module"
 }
