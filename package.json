@@ -113,7 +113,16 @@
   },
   "overrides": {
     "canvas": "3.2.0",
-    "tar@6": "8.2.3"
+    "tar@6": "8.2.3",
+    "@iconify/tools": {
+      "svgo": "3.3.5"
+    },
+    "svgtofont": {
+      "svgo": "3.3.5"
+    },
+    "svg2ttf": {
+      "@xmldom/xmldom": "0.8.15"
+    }
   },
   "type": "module"
 }
