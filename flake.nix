@@ -21,7 +21,7 @@
           src = ./.;
 
           nativeBuildInputs = [ pkgs.nodejs_24 ];
-          npmDepsHash = "sha256-2emij/IlnN14/POSRKN0Xgm5lhhhEuY57G2/2mhBYq8=";
+          npmDepsHash = "sha256-LqjJp87fOXtMR8UHDHnAULLg5zMG2AHKhgC+JbqgAew=";
           npmBuildScript = "build";
           npmInstallFlags = [ "--ignore-scripts" ];
           npmRebuildFlags = [ "--ignore-scripts" ];
